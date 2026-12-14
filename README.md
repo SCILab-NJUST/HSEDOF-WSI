@@ -147,5 +147,5 @@ This project is released under the [MIT License](LICENSE).
 
 ## Contact
 
-- Runnan Zhang: runnanzhang@njust.edu.com
-- Chao Zuo: zuochao@njust.edu.com
+- Runnan Zhang: runnanzhang@njust.edu.cn
+- Chao Zuo: zuochao@njust.edu.cn
